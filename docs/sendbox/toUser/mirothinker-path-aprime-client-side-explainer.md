@@ -59,7 +59,7 @@ Miro 托管 workflow(apodex-1-0-deepresearch,非 -h)  ← 请求里带 mcp_serve
 ## 4. 还没确认的(发 Miro)
 
 1. **命名**:`apodex-1-0-*` vs 文档 `mirothinker-1-7-*` —— 当前确切 id?
-2. **两个白名单**:workflow toolcall 白名单 + mcp_servers beta,是否都已为 `jasonjarvan@gmail.com` 开?
+2. **两个白名单**:workflow toolcall 白名单 + mcp_servers beta,是否都已为 `<账号邮箱>` 开?
 3. **mcp 工具是否真被调用**(非 fallback 到内置搜索)?
 4. **`mcp_servers` 精确 schema**:transport(公网 → http/SSE)、`access_token`/oauth 怎么填?
 5. **Miro 出口 IP 段**(用于你侧 IP 白名单,补无 URL 白名单)。
