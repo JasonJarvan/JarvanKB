@@ -14,10 +14,10 @@ server address at this service.
    The service listens on `127.0.0.1:48088` (JarvanKB 48xxx port convention).
 
 ## Access endpoints
-- **LAN:** `http://192.168.31.251:48088`
-- **Public — HTTPS (recommended):** `https://www.zhaoricheng.fun:48098` — Nginx TLS (Let's Encrypt)
-  → frps (`101.35.46.114`) → frpc proxy `jarvankb-cookie-manager` (remotePort 48088) → this service.
-- **Public — direct HTTP:** `http://101.35.46.114:48088` — works but no transport TLS; prefer HTTPS.
+- **LAN:** `http://REDACTED_IP`
+- **Public — HTTPS (recommended):** `https://REDACTED_DOMAIN` — Nginx TLS (Let's Encrypt)
+  → frps (`REDACTED_IP`) → frpc proxy `REDACTED_FRP_PROXY` (remotePort 48088) → this service.
+- **Public — direct HTTP:** `http://REDACTED_IP` — works but no transport TLS; prefer HTTPS.
 
 (frp client config: `~/Codes/Infra/frpc/frpc.toml`; after editing it run `sudo systemctl restart frpc`.)
 

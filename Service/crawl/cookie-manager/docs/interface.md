@@ -64,8 +64,8 @@
 Docker compose（见根 `README.md`）。本地监听 `127.0.0.1:48088`（JarvanKB 48xxx 端口段）。
 
 **访问入口**（公网经 frp 暴露，已端到端验证通）：
-- 局域网：`http://192.168.31.251:48088`
-- 公网 HTTPS（推荐）：`https://www.zhaoricheng.fun:48098`（Nginx TLS/Let's Encrypt → frps `101.35.46.114` → frpc 代理 `jarvankb-cookie-manager` remotePort 48088 → 本服务）
-- 公网直连 HTTP：`http://101.35.46.114:48088`（无传输层 TLS，优先用 HTTPS）
+- 局域网：`http://REDACTED_IP`
+- 公网 HTTPS（推荐）：`https://REDACTED_DOMAIN`（Nginx TLS/Let's Encrypt → frps `REDACTED_IP` → frpc 代理 `REDACTED_FRP_PROXY` remotePort 48088 → 本服务）
+- 公网直连 HTTP：`http://REDACTED_IP`（无传输层 TLS，优先用 HTTPS）
 
 **安全**：公网暴露强烈建议开 **header 鉴权**（config 设 `server.auth_token`；扩展"请求Header"填一行无空格 `X-CookieCloud-Token:<token>`），可把无密钥的扫描请求挡在 401。基础层仍靠 uuid+password 模糊保护 → 用长随机 uuid + 强密码。cookie 端到端 AES 加密、`/update` 不传密码，payload 即使明文 HTTP 也安全；公网访问**优先 HTTPS 入口**（尤其任何带 password 的 `/get`，否则密码会明文过网）。解密查看（`show`/`dump`）走本机 CLI，勿经公网。

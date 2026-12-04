@@ -12,9 +12,9 @@ Made after SP-1 was merged, on user request. Verified end-to-end (public HTTPS p
   `~/.ops-doc-maintainer-docs/.../rules.md`; 40xxx had a UDP occupant). 8088 was only CookieCloud's upstream
   default, NOT a protocol constraint — the extension points at a configurable URL, so the extension's server
   address simply uses the new port.
-- **Public exposure via frp.** frpc proxy `jarvankb-cookie-manager` (local 48088 → remote 48088) through frps
-  `101.35.46.114`; the frps host's Nginx terminates TLS → public **`https://www.zhaoricheng.fun:48098`**
-  (Let's Encrypt) and a direct plain endpoint `http://101.35.46.114:48088`. frps needed no `allowPorts` change
+- **Public exposure via frp.** frpc proxy `REDACTED_FRP_PROXY` (local 48088 → remote 48088) through frps
+  `REDACTED_IP`; the frps host's Nginx terminates TLS → public **`https://REDACTED_DOMAIN`**
+  (Let's Encrypt) and a direct plain endpoint `http://REDACTED_IP`. frps needed no `allowPorts` change
   (default allow). Coordinated via `docs/sendbox/toFRPS/handoff.md` (resolved). frpc recorded in ops
   `manual-software.txt`.
 - **Optional shared-secret header auth.** `server.auth_token` (+ `server.auth_header`, default

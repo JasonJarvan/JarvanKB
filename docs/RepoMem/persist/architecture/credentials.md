@@ -32,8 +32,8 @@ consume. (Aliyun AK / OSS credentials are out of v1 scope — R5 switched ASR to
 - **Flow:** extension → `POST /update {uuid, encrypted, crypto_type?}` (AES; `legacy` = CryptoJS
   passphrase/`Salted__`, or `aes-128-cbc-fixed`) → file-per-uuid store → hook engine + CLI + `/get`.
 - **Deployment / exposure:** local `127.0.0.1:48088` (JarvanKB **48xxx** service-port convention);
-  public via frp → **`https://www.zhaoricheng.fun:48098`** (Nginx TLS, Let's Encrypt) + direct
-  `http://101.35.46.114:48088`. Optional shared-secret header auth (`server.auth_token` →
+  public via frp → **`https://REDACTED_DOMAIN`** (Nginx TLS, Let's Encrypt) + direct
+  `http://REDACTED_IP`. Optional shared-secret header auth (`server.auth_token` →
   `X-CookieCloud-Token`). Real config `config/cookie-manager.yaml` holds secrets → gitignored.
 
 ### Host service-port convention — **48xxx** (ratified by root g4, 2026-06-14)
